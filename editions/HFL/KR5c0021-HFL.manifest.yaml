@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0021/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0021/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 洞神八帝妙精經
+  date: '2015-08-29 00:16:46.684321'
+  source:
+    repository: kanripo
+    path: KR5c0021
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0021_000-HFL.yaml, hash: 'sha256:1fe1173316fad1323c5dfafb3c685c87e75f6f2fab50e4e177667253083bb8e4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0021_000-HFL.markers.yaml, hash: 'sha256:bf0ad6d0d886be844b767124d66de4fdc7d2bc2775a10b0dd710852066c1242c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0021_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 6342
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:1135e82abe508ac1fc42e4bea478c8c21ea1d709dc51792fef0f9b77631edb4d
